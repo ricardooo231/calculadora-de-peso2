@@ -1,0 +1,55 @@
+body {
+    background-image: url('https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif'); /* Gato dançando */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Comic Sans MS', cursive; /* Fonte tosca */
+    text-align: center;
+    color: #00ff00; /* Verde limão */
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    font-size: 3em;
+    text-shadow: 3px 3px #000;
+    margin-bottom: 20px;
+}
+.container {
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo preto semi-transparente */
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+label {
+    font-size: 1.5em;
+    color: #ffff00; /* Amarelo gritante */
+    display: block;
+    margin: 10px 0;
+}
+input {
+    font-size: 1.2em;
+    padding: 10px;
+    border: 2px solid #ff00ff; /* Borda rosa choque */
+    border-radius: 5px;
+    margin-bottom: 10px;
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Peso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Calculadora de Peso</h1>
+    <div class="container">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome">
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" placeholder="Digite seu peso">
+        <button onclick="calcularPeso()">Calcular</button>
+        <p id="resultado">Preencha os campos para ver o resultado.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
